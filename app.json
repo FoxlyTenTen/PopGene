@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "PopGenCalculator",
+    "name": "PopGene Calculator",
     "slug": "PopGenCalculator",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/chromosom.png",
     "scheme": "popgencalculator",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -13,30 +13,45 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/chromosom.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.foxlyproxy.PopGenCalculator"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/chromosom.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/chromosom.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7ce69140-53a2-4f06-ae48-2afb9d5ff975"
+      }
+    },
+    "owner": "foxlyproxy",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7ce69140-53a2-4f06-ae48-2afb9d5ff975"
     }
   }
 }
